@@ -1,0 +1,8 @@
+---
+import { client } from "#/lib/client";
+
+const { languages } = await client.getProject();
+const defaultLanguage = languages[0];
+---
+
+<meta http-equiv="refresh" content={`0;url=/${defaultLanguage}/`} />
